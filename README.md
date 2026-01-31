@@ -48,7 +48,7 @@ make
 
 To flash, hold the boot button, plug the USB and run:
 ```
-cp pico_micro_ros_example.uf2 /media/$USER/RPI-RP2
+cp pico_micro_ros_garden.uf2 /media/$USER/RPI-RP2
 ```
 
 ### 3. Start Micro-ROS Agent
@@ -70,14 +70,14 @@ To use the UART serial protocol instead of USB (for example, to use micro-ROS in
 
 ```
 # Configure Pico
-pico_enable_stdio_usb(pico_micro_ros_example 0)
-pico_enable_stdio_uart(pico_micro_ros_example 1)
+pico_enable_stdio_usb(pico_micro_ros_garden 0)
+pico_enable_stdio_uart(pico_micro_ros_garden 1)
 ```
 
 ## What files are relevant?
 - `pico_uart_transport.c`: Contains the board specific implementation of the serial transport (no change needed).
 - `CMakeLists.txt`: CMake file.
-- `pico_micro_ros_example.c`: The actual ROS 2 publisher.
+- `pico_micro_ros_garden.c`: The actual ROS 2 publisher.
 
 ## How to build the precompiled library
 
