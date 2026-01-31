@@ -14,8 +14,6 @@ Je travaille sur un projet qui consiste à faire tourner un publisher sur un Rpi
 1° Compilation de l'exemple pour olbtenir le .uf2 à uploader sur le pico :
 
 
-
-
     cd /home/prune/micro_ros_ws/src/micro_ros_raspberrypi_pico_sdk/build cmake .. && make -j4
 
     Copie de : /home/prune/micro_ros_ws/src/micro_ros_raspberrypi_pico_sdk/build/pico_micro_ros_example.uf2
